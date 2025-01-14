@@ -4,3 +4,4 @@
 * Nyt training script med Wandb
 * Wandb config file
 * Docker og Wandb integreret.
+* Husk docstrings
