@@ -1,4 +1,4 @@
-Kathe prøver at lave en to do her
 
-* []
-* []
+
+* Få docker til at virke
+* Få Online wandb sat op 
