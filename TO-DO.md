@@ -12,6 +12,8 @@ from list:
 * [ ] Use profiling to optimize your code (M12)
 * [ ] Use logging to log important events in your code (M14)
 
+e.g. error: category is not part of the data. warning: categories is x and default is 10
+
 * [x] Use Weights & Biases to log training progress and other important metrics/artifacts in your code (M14)
 * [x] Consider running a hyperparameter optimization sweep (M14)
 
