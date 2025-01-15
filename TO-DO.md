@@ -11,6 +11,7 @@ from list:
 * [ ] *Used Hydra to load the configurations and manage your hyperparameters (M11)*
 * [ ] Use profiling to optimize your code (M12)
 * [ ] Use logging to log important events in your code (M14)
+
 * [x] Use Weights & Biases to log training progress and other important metrics/artifacts in your code (M14)
 * [x] Consider running a hyperparameter optimization sweep (M14)
 
